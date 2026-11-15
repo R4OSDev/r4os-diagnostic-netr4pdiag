@@ -4,7 +4,7 @@
 
 ## Package
 
-- Version: `0.1.11`
+- Version: `0.1.12`
 - Image target: `/R4OS/SOFTWARE/TERMINAL/DIAG/NETR4P.R4X`
 - Image scope: `test`
 - Canonical project manifest: `module.R4MF`
@@ -18,7 +18,7 @@ On Windows:
 
     Build.bat
 
-On Linux or macOS:
+On Linux:
 
     ./Build.sh
 
